@@ -1,11 +1,18 @@
 # Hi, I'm Riles
 
-I build useful things, and sometimes fun ones.
+This GitHub is my playground. It's where I try ideas, build things
+I wanted to exist, and learn by making. Most of my professional
+work lives elsewhere; what you'll find here is the curious side.
 
-Mostly AI agents, web apps and small experiments.
+### What I bring
+- Turning vague ideas into working software, fast
+- Full-stack, end to end: from design to deployment and maintenance
+- AI that ships: LLM apps, agents, evaluation
+- A founder's habit: I care about what gets used, not just what gets written
 
-### Things I built
+### How I work
+- Simple first. The best code is the code you don't have to write.
+- Ship, learn, iterate.
+- Write things down so the next person isn't lost.
 
-- **[Cratos](https://github.com/theriles/Cratos)**: schedule HTTP jobs per user, per event, without building your own scheduler.
-- **[Orkera](https://github.com/theriles/orkera)**: let a coding agent deploy your app. MCP server, Django control plane, Claude Code plugin. Open-sourced startup.
-- **[BlahBud](https://github.com/theriles/blahbud)**: an AI avatar that makes friends for you. Django Channels, Vue, LLM matching. Open-sourced startup.
+Open to interesting roles and projects.
