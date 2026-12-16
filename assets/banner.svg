@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0b1633"/><stop offset="1" stop-color="#1b3470"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 64px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .sub   { font: 400 22px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #a9bde8; }
+      .type  { font: 500 28px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6eeff; }
+    </style>
+    <clipPath id="frame"><rect width="1200" height="340" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <g fill="#3b5aa8" opacity="0.35">
+    <circle cx="1080" cy="330" r="90"/><circle cx="980" cy="350" r="70"/><circle cx="1180" cy="300" r="80"/>
+    <circle cx="70" cy="360" r="70"/><circle cx="170" cy="370" r="60"/>
+  </g>
+  <line x1="891" y1="-100" x2="891" y2="-57" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="5.3s" begin="2.0s" repeatCount="indefinite"/></line>
+  <line x1="634" y1="-100" x2="634" y2="-23" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="5.0s" begin="0.5s" repeatCount="indefinite"/></line>
+  <line x1="619" y1="-100" x2="619" y2="-55" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="5.2s" begin="1.1s" repeatCount="indefinite"/></line>
+  <line x1="1004" y1="-100" x2="1004" y2="-25" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></line>
+  <line x1="994" y1="-100" x2="994" y2="-46" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="2.7s" begin="2.8s" repeatCount="indefinite"/></line>
+  <line x1="1156" y1="-100" x2="1156" y2="-35" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="5.3s" begin="2.9s" repeatCount="indefinite"/></line>
+  <line x1="610" y1="-100" x2="610" y2="-52" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="5.4s" begin="0.2s" repeatCount="indefinite"/></line>
+  <line x1="856" y1="-100" x2="856" y2="-24" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="3.8s" begin="2.7s" repeatCount="indefinite"/></line>
+  <line x1="875" y1="-100" x2="875" y2="-54" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.5">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="4.2s" begin="3.4s" repeatCount="indefinite"/></line>
+  <text x="80" y="160" class="title">Hi, I'm Riles</text>
+  <text x="80" y="204" class="sub">This GitHub is my playground</text>
+
+  </g>
+</svg>
